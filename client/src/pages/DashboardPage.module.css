@@ -1,0 +1,43 @@
+.greeting { margin-bottom: 2rem; }
+.title { font-size: 26px; font-weight: 300; letter-spacing: -0.5px; color: var(--text); margin-bottom: 4px; }
+.sub { font-size: 14px; color: var(--text-muted); }
+
+.grid { display: flex; flex-direction: column; gap: 10px; margin-bottom: 2rem; }
+
+.card {
+  text-align: left;
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  width: 100%;
+}
+.card:hover { border-color: #b0aca4; background: #fdfcfb; }
+
+.cardTop { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.cardLabel { font-size: 15px; font-weight: 500; color: var(--text); }
+.badge {
+  font-size: 10px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: var(--blue-bg);
+  color: var(--blue);
+  letter-spacing: 0.2px;
+}
+
+.cardDesc { font-size: 13px; color: var(--text-muted); line-height: 1.6; margin-bottom: 0.75rem; }
+.cardArrow { font-size: 14px; color: var(--text-hint); }
+
+.historyLink { text-align: center; }
+.historyBtn {
+  background: none;
+  border: none;
+  font-size: 13px;
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.historyBtn:hover { color: var(--text); }
